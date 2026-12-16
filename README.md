@@ -6,6 +6,8 @@ A Python data analysis project exploring how Australia's vehicle market has chan
 
 I was interested in finding out how quickly the Australian automotive market is actually changing, particularly with ongoing discussion about the future of petrol-powered cars. To explore this, I analysed **new vehicle sales from 2021 to 2025** and **vehicle registrations from 2024 to 2026** using publicly available Australian data.
 
+**[View the full Python analysis](./ZZEN9021project.ipynb)**
+
 ## Tools used
 
 - **Python** — data analysis
